@@ -1,4 +1,4 @@
-# Modelo Físico (SQLite)
+.# Modelo Físico (SQLite)
 
 Script: [`sql/01-schema.sql`](../../sql/01-schema.sql). Ele começa com `PRAGMA foreign_keys = ON;`
 e cria as tabelas na ordem das dependências (cadastros → veículo → contrato → mensalidade →
