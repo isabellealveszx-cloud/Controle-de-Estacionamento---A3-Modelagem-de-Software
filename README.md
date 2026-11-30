@@ -90,6 +90,20 @@ sqlite3 -header -column estacionamento.db < sql/03-consultas.sql
 
 ## Dados de teste
 
+| Entidade | Quantidade | Detalhamento |
+|---|---:|---|
+| Estacionamentos | 1 | 80 vagas |
+| Funcionários | 3 | 3 funcionários cadastrados |
+| Clientes | 5 | 5 clientes cadastrados |
+| Veículos | 15 | 15 modelos de 7 marcas, sendo 3 sem cliente vinculado |
+| Tarifas | 3 | 3 tarifas cadastradas, sendo 1 vigente em 05/03/2024 |
+| Contratos | 3 | 1 contrato encerrado |
+| Mensalidades | 6 | 3 pagas e 3 pendentes |
+| Lojas | 3 | 1 loja sem estadia vinculada |
+| Estadias | 30 | 4 dias, 3 em aberto, 7 de mensalistas, 18 com fração de hora e 12 com loja vinculada |
+| Pagamentos | 21 | Distribuídos entre as 4 formas de pagamento |
+| Ocorrências | 5 | Distribuídas em 2 tipos |
+
 1 estacionamento (80 vagas), 3 funcionários, 5 clientes, 15 veículos (15 modelos de 7 marcas; 3 sem cliente),
 3 tarifas (uma vigente em 05/03/2024), 3 contratos (1 encerrado), 6 mensalidades (3 pagas, 3 pendentes),
 3 lojas (1 sem estadia), 30 estadias (4 dias, 3 em aberto, 7 de mensalistas, 18 com fração de hora,
