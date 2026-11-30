@@ -13,12 +13,11 @@ interface nem programa.
 
 | Nome completo | RA |
 |---|---|
-| Isabelle Alves Rodrigues | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| Isabelle Alves Rodrigues | 823160535 |
+| Edgleyson Kauan Leles da Silva | 82429903 |
+| Erick Neves Pinto | 8261104634 |
+| Giulia Braga Mantovani | 825157315 |
+| Endel Dias de Deus | 823125598 |
 
 ## Estrutura do repositório
 
