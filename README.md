@@ -104,11 +104,6 @@ sqlite3 -header -column estacionamento.db < sql/03-consultas.sql
 | Pagamentos | 21 | Distribuídos entre as 4 formas de pagamento |
 | Ocorrências | 5 | Distribuídas em 2 tipos |
 
-1 estacionamento (80 vagas), 3 funcionários, 5 clientes, 15 veículos (15 modelos de 7 marcas; 3 sem cliente),
-3 tarifas (uma vigente em 05/03/2024), 3 contratos (1 encerrado), 6 mensalidades (3 pagas, 3 pendentes),
-3 lojas (1 sem estadia), 30 estadias (4 dias, 3 em aberto, 7 de mensalistas, 18 com fração de hora,
-12 com loja), 21 pagamentos (nas 4 formas) e 5 ocorrências (2 tipos). Todos os dados são fictícios.
-
 ## Ferramentas
 
 - **SQLite** e **DB Browser for SQLite** — criação, carga e consultas
